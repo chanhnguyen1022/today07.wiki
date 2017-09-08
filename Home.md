@@ -258,3 +258,44 @@
 </style>
 </body>
 </html>
+
+
+
+login nhập username+password vào enter là ra lỗi này
+HTTPステータス 500 -
+
+type 例外レポート
+
+メッセージ
+
+説明 The server encountered an internal error () that prevented it from fulfilling this request.
+
+例外
+
+org.apache.jasper.JasperException: Exception in JSP: /search.jsp:49
+
+46: 					name="Form">
+47: 
+48: 					<label style="margin-right: 8%; font-size: 19px; margin-left: 3%;">Customer Name</label> <input type="text" name="customer_Name" id="txtCustomerName"
+49: 						style="margin-right: 3%; width: 13%;" <%if (form.getCustomer_Name() != null) {%>
+50: 						value="<%=form.getCustomer_Name()%>" <%}%>> <label style="font-size: 18px;">Sex</label>
+51: 					<select name="sex" id="cboSex" style="margin-right:6%;">
+52: 						<option value="false"></option>
+
+
+Stacktrace:
+	org.apache.jasper.servlet.JspServletWrapper.handleJspException(JspServletWrapper.java:489)
+	org.apache.jasper.servlet.JspServletWrapper.service(JspServletWrapper.java:411)
+	org.apache.jasper.servlet.JspServlet.serviceJspFile(JspServlet.java:308)
+	org.apache.jasper.servlet.JspServlet.service(JspServlet.java:259)
+	javax.servlet.http.HttpServlet.service(HttpServlet.java:729)
+	org.apache.struts.action.RequestProcessor.doForward(RequestProcessor.java:1056)
+	org.apache.struts.action.RequestProcessor.processForwardConfig(RequestProcessor.java:388)
+	org.apache.struts.action.RequestProcessor.process(RequestProcessor.java:231)
+	org.apache.struts.action.ActionServlet.process(ActionServlet.java:1164)
+	org.apache.struts.action.ActionServlet.doPost(ActionServlet.java:415)
+	javax.servlet.http.HttpServlet.service(HttpServlet.java:647)
+	javax.servlet.http.HttpServlet.service(HttpServlet.java:729)
+	org.apache.struts.action.RequestProcessor.doForward(RequestProcessor.java:1056)
+	org.apache.struts.action.RequestProcessor.processForwardConfig(RequestProcessor.java:388)
+	org.apache.struts.action.RequestProcessor.process(RequestProcessor.java:231)
